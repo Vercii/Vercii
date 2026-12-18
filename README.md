@@ -10,8 +10,8 @@ I'm passionate about exploring new technologies and continuously improving my sk
 | --------------------------------- | ------------------------------------------------ |
 | ☁️ Cloud & DevOps                 | AWS, Docker, Linux, Git, GitHub                  |
 | 🤖 AI & Automation                | n8n, Gemini API, REST APIs, Workflow Automation  |
-| 💻 Programming                    | Python, JavaScript, TypeScript                   |
-| 🌐 Web Development                | React, Next.js, Node.js, Express.js              |
+| 💻 Programming                    | Python, JavaScript, TypeScript, PHP              |
+| 🌐 Web Development                | React, Next.js, Node.js, Express.js, Laravel     |
 | 🗄️ Databases                     | PostgreSQL (Supabase), MySQL, Firebase, DynamoDB |
 | ⚙️ Business Application Platforms | Knack, Appsmith                                  |
 
